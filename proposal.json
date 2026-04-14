@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+      "authority": "cnho10d07y265gmmuvt4z0w9aw880jnsr700jxqv6wr",
+      "plan": {
+        "name": "v2",
+        "height": "300",
+        "info": "upgrade v2"
+      }
+    }
+  ],
+  "metadata": "upgrade v2",
+  "deposit": "10000000stake",
+  "title": "Upgrade to v2",
+  "summary": "Add wasm + tokenfactory"
+}
